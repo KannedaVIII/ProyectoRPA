@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema ERP - Inventario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>📦 Registro de Inventario</h2>
+        
+        <div class="form-group">
+            <label for="nombre">Nombre del Producto</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Camiseta técnica negra">
+        </div>
+        
+        <div class="form-group">
+            <label for="precio">Precio de Venta (€)</label>
+            <input type="number" id="precio" name="precio" placeholder="0.00">
+        </div>
+        
+        <div class="form-group">
+            <label for="stock">Stock Inicial (Unidades)</label>
+            <input type="number" id="stock" name="stock" placeholder="0">
+        </div>
+        
+        <div class="form-group">
+            <label for="categoria">Categoría del Catálogo</label>
+            <select id="categoria" name="categoria">
+                <option value="">Selecciona una familia...</option>
+                <option value="ropa">Ropa y Textil</option>
+                <option value="tecnologia">Electrónica</option>
+                <option value="hogar">Hogar y Decoración</option>
+            </select>
+        </div>
+        
+        <button id="btn_guardar">Registrar Producto</button>
+        
+        <div id="toast"></div>
+    </div>
+
+    <script>
+        document.getElementById('btn_guardar').addEventListener('click', () => {
+            const toast = document.getElementById('toast');
+            toast.innerHTML = "✨ Producto registrado en la base de datos";
+            toast.style.display = 'block';
+            setTimeout(() => { toast.style.display = 'none'; }, 4000);
+        });
+    </script>
+
+
+    <div id="recorder-panel">
+        <h4>RPA Dev Tools</h4>
+        <button id="btn-start">▶ Start</button>
+        <button id="btn-stop" disabled>⏹ Stop</button>
+        <button id="btn-download" disabled>⬇ JSON</button>
+    </div>
+
+    <script>
+        let isRecording = false;
+        let steps = []; 
+
+        const btnStart = document.getElementById('btn-start');
+        const btnStop = document.getElementById('btn-stop');
+        const btnDownload = document.getElementById('btn-download');
+
+        btnStart.addEventListener('click', () => {
+            isRecording = true;
+            steps = []; 
+            btnStart.disabled = true;
+            btnStop.disabled = false;
+            btnDownload.disabled = true;
+        });
+
+        btnStop.addEventListener('click', () => {
+            isRecording = false;
+            btnStart.disabled = false;
+            btnStop.disabled = true;
+            btnDownload.disabled = false;
+        });
+
+        function getSelector(element) {
+            if (element.id) return `#${element.id}`;
+            if (element.name) return `[name="${element.name}"]`;
+            return null; 
+        }
+
+        function getPlaceholder(element) {
+            let fieldName = element.id || element.name || "desconocido";
+            return `{{${fieldName}}}`; 
+        }
+
+        document.addEventListener('click', (e) => {
+            if (!isRecording || e.target.closest('#recorder-panel')) return; 
+
+            const selector = getSelector(e.target);
+            if (selector) {
+                steps.push({
+                    type: "click",
+                    target: { by: "css", value: selector }
+                });
+                
+                if(selector.includes('btn_guardar') || e.target.innerText.includes('Registrar')) {
+                    steps.push({
+                        type: "wait_for_text",
+                        target: { by: "css", value: "#toast" },
+                        contains: "registrado"
+                    });
+                }
+            }
+        }, true); 
+
+        document.addEventListener('change', (e) => {
+            if (!isRecording || e.target.closest('#recorder-panel')) return;
+
+            const selector = getSelector(e.target);
+            if (!selector) return;
+
+            if (e.target.tagName.toLowerCase() === 'select') {
+                steps.push({
+                    type: "select",
+                    target: { by: "css", value: selector },
+                    value: getPlaceholder(e.target) 
+                });
+            } 
+            else if (e.target.tagName.toLowerCase() === 'input') {
+                steps.push({
+                    type: "type",
+                    target: { by: "css", value: selector },
+                    value: getPlaceholder(e.target)
+                });
+            }
+        }, true);
+
+        btnDownload.addEventListener('click', () => {
+            const workflow = {
+                id: "alta_producto_01",
+                titulo: "Alta de Producto",
+                descripcion: "Procedimiento para registrar un nuevo producto en el sistema",
+                app: "WebForm Local",
+                url: window.location.href,
+                tags: ["alta", "producto", "inventario"],
+                param_schema: {
+                    nombre: "string",
+                    precio: "number",
+                    stock: "number",
+                    categoria: "string"
+                },
+                steps: steps
+            };
+
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(workflow, null, 2));
+            const downloadAnchorNode = document.createElement('a');
+            downloadAnchorNode.setAttribute("href", dataStr);
+            downloadAnchorNode.setAttribute("download", "alta_producto_v1.workflow.json"); 
+            document.body.appendChild(downloadAnchorNode); 
+            downloadAnchorNode.click();
+            downloadAnchorNode.remove();
+        });
+    </script>
+</body>
+</html>

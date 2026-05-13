@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|c:\\users\\izand\\desktop\\delgado_martinez_izan_proyecto_langchain\\proyectolangchain\\proyectolangchain\\views\\chatpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|solutionrelative:proyectolangchain\\views\\chatpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|c:\\users\\izand\\desktop\\delgado_martinez_izan_proyecto_langchain\\proyectolangchain\\proyectolangchain\\viewmodels\\chatviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|solutionrelative:proyectolangchain\\viewmodels\\chatviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|c:\\users\\izand\\desktop\\delgado_martinez_izan_proyecto_langchain\\proyectolangchain\\proyectolangchain\\models\\chatmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|solutionrelative:proyectolangchain\\models\\chatmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|c:\\users\\izand\\desktop\\delgado_martinez_izan_proyecto_langchain\\proyectolangchain\\proyectolangchain\\views\\chatpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|solutionrelative:proyectolangchain\\views\\chatpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|c:\\users\\izand\\desktop\\delgado_martinez_izan_proyecto_langchain\\proyectolangchain\\proyectolangchain\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAC510BC-BDB1-FB58-0A80-7DCC0FD3C348}|ProyectoLangChain\\ProyectoLangChain.csproj|solutionrelative:proyectolangchain\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\App.xaml.cs",
+              "RelativeDocumentMoniker": "ProyectoLangChain\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\App.xaml.cs",
+              "RelativeToolTip": "ProyectoLangChain\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:36:34.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\Views\\ChatPage.xaml.cs",
+              "RelativeDocumentMoniker": "ProyectoLangChain\\Views\\ChatPage.xaml.cs",
+              "ToolTip": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\Views\\ChatPage.xaml.cs",
+              "RelativeToolTip": "ProyectoLangChain\\Views\\ChatPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:33:26.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatPage.xaml",
+              "DocumentMoniker": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\Views\\ChatPage.xaml",
+              "RelativeDocumentMoniker": "ProyectoLangChain\\Views\\ChatPage.xaml",
+              "ToolTip": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\Views\\ChatPage.xaml",
+              "RelativeToolTip": "ProyectoLangChain\\Views\\ChatPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-09T15:31:08.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\ViewModels\\ChatViewModels.cs",
+              "RelativeDocumentMoniker": "ProyectoLangChain\\ViewModels\\ChatViewModels.cs",
+              "ToolTip": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\ViewModels\\ChatViewModels.cs",
+              "RelativeToolTip": "ProyectoLangChain\\ViewModels\\ChatViewModels.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:29:03.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatModels.cs",
+              "DocumentMoniker": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\Models\\ChatModels.cs",
+              "RelativeDocumentMoniker": "ProyectoLangChain\\Models\\ChatModels.cs",
+              "ToolTip": "C:\\Users\\izand\\Desktop\\Delgado_Martinez_Izan_Proyecto_LangChain\\ProyectoLangChain\\ProyectoLangChain\\Models\\ChatModels.cs",
+              "RelativeToolTip": "ProyectoLangChain\\Models\\ChatModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T15:24:30.277Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

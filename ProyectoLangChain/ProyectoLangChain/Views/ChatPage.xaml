@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:ProyectoLangChain.ViewModels"
+             x:Class="ProyectoLangChain.Views.ChatPage"
+             Title="Agente RPA"
+             BackgroundColor="#1E1E1E">
+    <ContentPage.BindingContext>
+        <viewmodels:ChatViewModel />
+    </ContentPage.BindingContext>
+
+    <Grid RowDefinitions="*, Auto" Padding="10">
+
+        <CollectionView Grid.Row="0" ItemsSource="{Binding Mensajes}" Margin="0,0,0,10">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="0, 5" HorizontalOptions="FillAndExpand">
+
+                        <Frame x:Name="MessageBox"
+                               Padding="15" 
+                               CornerRadius="12" 
+                               BackgroundColor="#EBEBEB"
+                               HasShadow="False"
+                               HorizontalOptions="Start" 
+                               MaximumWidthRequest="600"
+                               Margin="10, 0, 100, 0">
+                            <Label Text="{Binding Texto}" 
+                                   FontSize="15" 
+                                   TextColor="#1A1A1A"/>
+
+                            <Frame.Triggers>
+                                <DataTrigger TargetType="Frame" Binding="{Binding EsUsuario}" Value="True">
+                                    <Setter Property="HorizontalOptions" Value="End" />
+                                    <Setter Property="BackgroundColor" Value="#B2EBF2" />
+                                    <Setter Property="Margin" Value="100, 0, 10, 0" />
+                                </DataTrigger>
+                            </Frame.Triggers>
+                        </Frame>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Grid Grid.Row="1" ColumnDefinitions="*, Auto" ColumnSpacing="10" Padding="5">
+
+            <Frame Grid.Column="0" Padding="0" CornerRadius="25" BackgroundColor="#2D2D2D" BorderColor="#444444" HasShadow="False">
+                <Entry Text="{Binding TextoEntrada}" 
+                       Placeholder="Escribe tu petición..." 
+                       PlaceholderColor="#888888"
+                       TextColor="White"
+                       Margin="20,5,20,5"
+                       ClearButtonVisibility="WhileEditing"
+                       VerticalOptions="Center"
+                       ReturnCommand="{Binding EnviarMensajeCommand}"/>
+            </Frame>
+
+            <Button Grid.Column="1" 
+                    Text="Enviar" 
+                    Command="{Binding EnviarMensajeCommand}" 
+                    BackgroundColor="#BB86FC" 
+                    TextColor="Black" 
+                    FontAttributes="Bold"
+                    CornerRadius="25"
+                    Padding="20,10" />
+        </Grid>
+    </Grid>
+</ContentPage>

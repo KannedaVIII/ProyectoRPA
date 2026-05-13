@@ -1,0 +1,49 @@
+{
+  "id": "alta_producto_01",
+  "titulo": "Alta de Producto",
+  "descripcion": "Procedimiento para registrar un nuevo producto en el sistema",
+  "app": "WebForm Local",
+  "url": "file:///C:/Users/izand/Desktop/Delgado_Martinez_Izan_Proyecto_LangChain/Proyecto_LangChain/index.html",
+  "tags": [
+    "alta",
+    "producto",
+    "inventario"
+  ],
+  "param_schema": {
+    "nombre": "string",
+    "precio": "number",
+    "stock": "number",
+    "categoria": "string"
+  },
+  "steps": [
+    {
+      "type": "type",
+      "target": { "value": "#nombre" },
+      "value": "{{nombre}}"
+    },
+    {
+      "type": "type",
+      "target": { "value": "#precio" },
+      "value": "{{precio}}"
+    },
+    {
+      "type": "type",
+      "target": { "value": "#stock" },
+      "value": "{{stock}}"
+    },
+    {
+      "type": "select",
+      "target": { "value": "#categoria" },
+      "value": "{{categoria}}"
+    },
+    {
+      "type": "click",
+      "target": { "value": "#btn_guardar" }
+    },
+    {
+      "type": "wait_for_text",
+      "target": { "value": "#toast" },
+      "contains": "registrado"
+    }
+  ]
+}
